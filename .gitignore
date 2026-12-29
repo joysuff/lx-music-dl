@@ -1,0 +1,8 @@
+node_modules/
+downloads/
+*.log
+.DS_Store
+.cache/
+.workbuddy/
+lx-dl.config.json
+*.part

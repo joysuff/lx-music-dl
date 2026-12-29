@@ -1,0 +1,35 @@
+{
+  "name": "lx-music-dl",
+  "version": "1.3.0",
+  "description": "基于洛雪音乐自定义音源的搜索与下载工具，支持歌手/歌单批量下载、歌词封面内嵌与音质选择",
+  "bin": {
+    "lxdl": "bin/lxdl.js"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "search": "node bin/lxdl.js search",
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "lx-music",
+    "music",
+    "downloader",
+    "cli",
+    "netease",
+    "qqmusic",
+    "kugou",
+    "kuwo"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joysuff/lx-music-dl.git"
+  },
+  "homepage": "https://github.com/joysuff/lx-music-dl#readme",
+  "bugs": {
+    "url": "https://github.com/joysuff/lx-music-dl/issues"
+  },
+  "license": "MIT"
+}
